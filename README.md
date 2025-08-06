@@ -4,7 +4,7 @@ This repository contains a JMeter test plan to demonstrate CRUD operations using
 
 ## Contents
 
-- `assignment2_testplan.jmx`: JMeter Test Plan
+- `Assignment2_jmeter.jmx`: JMeter Test Plan
 - `data.csv`: Input data for POST requests
 
 ## Features
